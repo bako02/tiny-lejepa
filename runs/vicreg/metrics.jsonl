@@ -1,0 +1,7 @@
+{"step": 0, "lr": 0.0, "loss": 0.71344, "inv": 0.06899, "reg": 0.64444, "eff_rank_proj": 11.67, "proj_std_mean": 0.3599, "sec": 3.3}
+{"step": 100, "lr": 0.000965, "loss": 0.23691, "inv": 0.07022, "reg": 0.16668, "eff_rank_proj": 8.21, "proj_std_mean": 1.0198, "sec": 18.7}
+{"step": 200, "lr": 0.000806, "loss": 0.10606, "inv": 0.04686, "reg": 0.0592, "eff_rank_proj": 10.08, "proj_std_mean": 1.0291, "sec": 33.8}
+{"step": 300, "lr": 0.000564, "loss": 0.08603, "inv": 0.04114, "reg": 0.04488, "eff_rank_proj": 10.91, "proj_std_mean": 1.0708, "sec": 49.0}
+{"step": 400, "lr": 0.000311, "loss": 0.07317, "inv": 0.03639, "reg": 0.03678, "eff_rank_proj": 11.24, "proj_std_mean": 1.0444, "sec": 64.1}
+{"step": 500, "lr": 0.00012, "loss": 0.06351, "inv": 0.03279, "reg": 0.03072, "eff_rank_proj": 11.92, "proj_std_mean": 1.0555, "sec": 79.2}
+{"step": 599, "lr": 5e-05, "loss": 0.05955, "inv": 0.03116, "reg": 0.02839, "eff_rank_proj": 12.13, "proj_std_mean": 1.0552, "sec": 94.2}

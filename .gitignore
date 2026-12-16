@@ -1,0 +1,8 @@
+.venv/
+data/
+__pycache__/
+*.pyc
+runs/smoke/
+runs/*/encoder.pt
+runs/*.log
+runs_l0.log
